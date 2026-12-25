@@ -19,4 +19,3 @@
 | Baskı devre transfer kâğıdı, A4 | 10 yaprak |
 | Matkap ucu 0,8 mm | 5 adet |
 | Matkap ucu 1,2 mm | 3 adet |
-| Lehim teli | 1 adet (100 g) |
