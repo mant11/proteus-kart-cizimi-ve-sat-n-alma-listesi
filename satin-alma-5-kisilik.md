@@ -17,7 +17,6 @@
 | İnce montaj kablosu, siyah | 2 metre |
 | Bakır plaket, tek yüzlü, 10x10 cm | 6 adet |
 | Baskı devre transfer kâğıdı, A4 | 10 yaprak |
-| Demir 3 klorür | 1 litre |
 | Matkap ucu 0,8 mm | 5 adet |
 | Matkap ucu 1,2 mm | 3 adet |
 | Lehim teli | 1 adet (100 g) |
